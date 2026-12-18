@@ -3,7 +3,7 @@ import type { CoinConfig } from "./types";
 export const BYBIT_COINS_CONFIG: CoinConfig[] = [
   {
     SYMBOL: "CSPR/USDT",
-    USDT_QUANTITY: 110,
+    USDT_QUANTITY: 40,
     STOP_LOSS_PCT: 3,
     SELL_RANGE: 0.6,
     BUY_RANGE: 0.1,
@@ -33,20 +33,5 @@ export const BYBIT_COINS_CONFIG: CoinConfig[] = [
     MAX_RANGE_PCT: 100,
     MAX_TREND_FACTOR: 0.99,
   },
-   {
-    SYMBOL: "CLOUD/USDT",
-    USDT_QUANTITY: 10,
-    STOP_LOSS_PCT: 10,
-    SELL_RANGE: 0.6,
-    BUY_RANGE: 0.1,
-    TRADE_INTERVAL_MS: 15000,
-    INTERVAL_AFTER_STOPLOSS_MS: 5 * 60 * 60 * 1000,
-    ORDER_TIMEOUT_MS: 30 * 60 * 1000,
-    ANALIZE_INTERVAL_CANDLES: 250,
-    CANDLES_INTERVAL: "30",
-    LOOCAL_LOOKBACK: 250,
-    MIN_RANGE_PCT: 1,
-    MAX_RANGE_PCT: 100,
-    MAX_TREND_FACTOR: 0.99,
-  },
+
 ];

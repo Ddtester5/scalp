@@ -3,7 +3,7 @@ import type { CoinConfig } from "./types";
 export const GATE_COINS_CONFIG: CoinConfig[] = [
   {
     SYMBOL: "SHM/USDT",
-    USDT_QUANTITY: 10,
+    USDT_QUANTITY: 20,
     STOP_LOSS_PCT: 5,
     SELL_RANGE: 0.7,
     BUY_RANGE: 0.1,
@@ -35,7 +35,7 @@ export const GATE_COINS_CONFIG: CoinConfig[] = [
   },
   {
     SYMBOL: "AIV/USDT",
-    USDT_QUANTITY: 50,
+    USDT_QUANTITY: 70,
     STOP_LOSS_PCT: 10,
     SELL_RANGE: 0.7,
     BUY_RANGE: 0.1,

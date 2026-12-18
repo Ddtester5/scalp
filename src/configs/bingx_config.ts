@@ -21,7 +21,7 @@ export const BINGX_COINS_CONFIG: CoinConfig[] = [
     },
     {
         SYMBOL: "MBG/USDT",
-        USDT_QUANTITY: 40,
+        USDT_QUANTITY: 60,
         STOP_LOSS_PCT: 2,
         SELL_RANGE: 0.7,
         BUY_RANGE: 0.1,
@@ -37,7 +37,7 @@ export const BINGX_COINS_CONFIG: CoinConfig[] = [
     },
     {
         SYMBOL: "CTM/USDT",
-        USDT_QUANTITY: 10,
+        USDT_QUANTITY: 20,
         STOP_LOSS_PCT: 2,
         SELL_RANGE: 0.7,
         BUY_RANGE: 0.1,
@@ -51,21 +51,6 @@ export const BINGX_COINS_CONFIG: CoinConfig[] = [
         MAX_RANGE_PCT: 100,
         MAX_TREND_FACTOR: 0.99,
     },
-    {
-        SYMBOL: "COINDEPO/USDT",
-        USDT_QUANTITY: 30,
-        STOP_LOSS_PCT: 3,
-        SELL_RANGE: 0.7,
-        BUY_RANGE: 0.1,
-        TRADE_INTERVAL_MS: 15000,
-        INTERVAL_AFTER_STOPLOSS_MS: 5 * 60 * 60 * 1000,
-        ORDER_TIMEOUT_MS: 3 * 60 * 1000,
-        ANALIZE_INTERVAL_CANDLES: 16,
-        CANDLES_INTERVAL: "30",
-        LOOCAL_LOOKBACK: 16,
-        MIN_RANGE_PCT: 0,
-        MAX_RANGE_PCT: 100,
-        MAX_TREND_FACTOR: 0.99,
-    },
+
 
 ];
