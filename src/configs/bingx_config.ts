@@ -5,7 +5,7 @@ export const BINGX_COINS_CONFIG: CoinConfig[] = [
 
     {
         SYMBOL: "WFI/USDT",
-        USDT_QUANTITY: 20,
+        USDT_QUANTITY: 40,
         STOP_LOSS_PCT: 5,
         SELL_RANGE: 0.7,
         BUY_RANGE: 0.1,
@@ -21,7 +21,7 @@ export const BINGX_COINS_CONFIG: CoinConfig[] = [
     },
     {
         SYMBOL: "MBG/USDT",
-        USDT_QUANTITY: 60,
+        USDT_QUANTITY: 200,
         STOP_LOSS_PCT: 2,
         SELL_RANGE: 0.7,
         BUY_RANGE: 0.1,
@@ -37,7 +37,7 @@ export const BINGX_COINS_CONFIG: CoinConfig[] = [
     },
     {
         SYMBOL: "CTM/USDT",
-        USDT_QUANTITY: 20,
+        USDT_QUANTITY: 150,
         STOP_LOSS_PCT: 2,
         SELL_RANGE: 0.7,
         BUY_RANGE: 0.1,
